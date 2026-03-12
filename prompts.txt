@@ -1,0 +1,11 @@
+Prompt Used for AI Website Copy Generation
+
+Generate website content for a local cafe.
+
+Include:
+1. Homepage headline
+2. Short introduction about the cafe
+3. Menu or services highlights
+4. Call-to-action encouraging customers to visit
+
+Keep the tone friendly, welcoming, and suitable for a cafe website.
